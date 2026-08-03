@@ -1,40 +1,40 @@
-# 🚀 After Effects Scripts
+# 🚀 After Effects 스크립트 모음
 
-A collection of helpful workflow scripts for After Effects that either run natively right from the After Effects menu or partner well with 3rd party tools from [aescripts + aeplugins](https://aescripts.com/) such as [KBar3](https://aescripts.com/kbar/), [Tool Launcher](https://aescripts.com/tool-launcher/), [Quick Menu 3](https://aescripts.com/quick-menu/).
+After Effects 메뉴에서 바로 실행하거나 [aescripts + aeplugins](https://aescripts.com/)의 [KBar3](https://aescripts.com/kbar/), [Tool Launcher](https://aescripts.com/tool-launcher/), [Quick Menu 3](https://aescripts.com/quick-menu/) 같은 도구에 등록해서 쓸 수 있는 작업용 스크립트 모음이에요.
 
-To run a script natively in After Effects use `File > Script > Run Script File...` and choose the script.
+After Effects에서 직접 실행하려면 `파일(File) > 스크립트(Scripts) > 스크립트 파일 실행(Run Script File...)`으로 들어가서 원하는 `.jsx` 파일을 고르면 돼요.
 
-## 💾 Download Scripts
+## 💾 스크립트 받기
 
-There are two ways to download these tools:
+스크립트를 받는 방법은 두 가지예요.
 
-### 📄 Download Single Script
+### 📄 스크립트 하나만 받기
 
-From a script page, click the `Download raw file` near the upper right of code window.
+원하는 스크립트 페이지를 열고 코드 창 오른쪽 위에 있는 `Download raw file`을 누르세요.
 
-### 📁 Download Entire Collection
+### 📁 전체 스크립트 한꺼번에 받기
 
-From the front page, click the green `Code` button and then click `Download ZIP.` From there, you can unzip the file and choose any script file you want.
+저장소 첫 화면에서 초록색 `Code` 버튼을 누른 다음 `Download ZIP`을 선택하세요. 압축을 풀고 필요한 스크립트만 골라 쓰면 돼요.
 
-## 🧩 Script Categories
+## 🧩 스크립트 분류
 
-Browse scripts by category:
+기능별로 나눠져 있어요.
 
-- 🎬 [Compositions](/Compositions)
-- 🤖 [Expressions](/Expressions)
-- 💎 [Keyframes](/Keyframes)
-- 🥞 [Layers](/Layers)
+- 🎬 [컴포지션](/Compositions)
+- 🤖 [표현식](/Expressions)
+- 💎 [키프레임](/Keyframes)
+- 🥞 [레이어](/Layers)
 - 🪶 [Lottie](/Lottie)
-- 🏷️ [Markers](/Markers)
-- 🗄️ [Project](/Project)
-- 🎛️ [Properties](/Properties)
-- 🎯 [Selection](/Selection)
-- 🧰 [Utilities](/Utilities)
+- 🏷️ [마커](/Markers)
+- 🗄️ [프로젝트](/Project)
+- 🎛️ [속성](/Properties)
+- 🎯 [선택](/Selection)
+- 🧰 [유틸리티](/Utilities)
 
-## 💡 Usage & Support
+## 💡 사용 전 확인할 점
 
-Please keep in mind these scripts are provided as-is. They're written specifially to support my setup and After Effects workflow so they don't include extensive error handling or validation.
+이 스크립트들은 제작자의 작업 환경과 After Effects 사용 방식에 맞춰 작성됐어요. 복잡한 오류 처리나 입력값 검사는 거의 들어 있지 않아요.
 
-Please review each script before using it to ensure it fits your workflow and file struture.
+실제 프로젝트에 쓰기 전에 코드를 한 번 훑어보고, 자신의 작업 방식과 파일 구조에 맞는지 확인하세요. 중요한 프로젝트라면 복사본에서 먼저 테스트하는 편이 안전해요.
 
-While I'm more than happy to share these tools with the animation community, I'm unable to provide support or guarantee compatibility with all After Effects configurations. Feel free to fork and modify them to suit your needs!
+모든 After Effects 버전과 환경에서의 동작을 보장하거나 개별 사용법을 지원하기는 어려워요. 필요한 부분은 포크한 뒤 자유롭게 수정해서 사용하세요.

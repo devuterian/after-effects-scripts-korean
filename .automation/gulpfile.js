@@ -5,6 +5,10 @@ const path = require("path");
 const through = require("through2").default;
 const {ESLint} = require("eslint");
 
+const descriptionsKo = JSON.parse(
+    fs.readFileSync(path.join(__dirname, "descriptions-ko.json"), "utf8")
+);
+
 const categories = fs.readdirSync("../")
     .filter(name => {
         const fullPath = path.join("..", name);
@@ -27,6 +31,19 @@ const categoryEmojis = {
     "Utilities": "🧰"
 };
 
+const categoryNamesKo = {
+    "Compositions": "컴포지션",
+    "Expressions": "표현식",
+    "Keyframes": "키프레임",
+    "Layers": "레이어",
+    "Lottie": "Lottie",
+    "Markers": "마커",
+    "Project": "프로젝트",
+    "Properties": "속성",
+    "Selection": "선택",
+    "Utilities": "유틸리티"
+};
+
 gulp.task("build", async () => {
     const categoryTemplate = fs.readFileSync("template-category.hbs", "utf8");
     const rootTemplate = fs.readFileSync("template-root.hbs", "utf8");
@@ -37,7 +54,7 @@ gulp.task("build", async () => {
 
         try {
             const customizedTemplate = categoryTemplate
-                .replace(/{{categoryName}}/g, category)
+                .replace(/{{categoryName}}/g, categoryNamesKo[category] || category)
                 .replace(/{{categoryEmoji}}/g, categoryEmojis[category] || "");
 
             const output = await jsdoc2md.render({
@@ -61,7 +78,9 @@ gulp.task("build", async () => {
 
     try {
         const categoryList = categories
-            .map(cat => `- ${categoryEmojis[cat] || ""} [${cat}](/${cat})`)
+            .map(cat =>
+                `- ${categoryEmojis[cat] || ""} [${categoryNamesKo[cat] || cat}](/${cat})`
+            )
             .join("\n");
         const categoryListRegex = /{{#each categories}}[\s\S]*?{{\/each}}/g;
         const customizedTemplate = rootTemplate.replace(categoryListRegex, categoryList);
@@ -97,8 +116,11 @@ gulp.task("validate", () => {
                     if (match && match[1]) {
                         const docName = match[1].trim();
                         if (fileNameStripped !== docName) {
-                            const error = new Error(`Mismatch in ${fileName}.jsx`);
-                            return cb(error);
+                            return cb(new Error(`Mismatch in ${fileName}.jsx`));
+                        }
+                        if (!Object.prototype.hasOwnProperty.call(descriptionsKo, docName) ||
+                            !descriptionsKo[docName].trim()) {
+                            return cb(new Error(`Missing Korean description for ${docName}`));
                         }
                     }
                 }

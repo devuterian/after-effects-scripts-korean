@@ -1,99 +1,93 @@
-# 🤖 Expressions Scripts
+# 🤖 표현식 스크립트
 
 ### [Add Posterize Time Expression (v2.2)](Add_Posterize_Time_Expression.jsx)
 
-Add `posterizeTime(fps)` expression to all selected properties. Default `fps` will
-be half the current frame rate and existing expressions will be preserved.
+선택한 모든 속성에 `posterizeTime(fps)` 표현식을 추가해요. 기본 `fps`는 현재 프레임레이트의 절반이며, 기존 표현식은 그대로 보존해요.
 
 ---
 
 ### [Add Simple Loop Expression (v1.2)](Add_Simple_Loop_Expression.jsx)
 
-Add a loop expression to all selected properties. Use the popup window to customize
-the loop or press the `Enter` key to use the defaults.
+선택한 모든 속성에 루프 표현식을 추가해요. 팝업에서 루프 방식을 바꾸거나 `Enter` 키를 눌러 기본값을 바로 적용할 수 있어요.
 
-Loop Directions:
-* `loopIn()`
-* `loopOut()` (default)
+루프 방향:
+- `loopIn()`
+- `loopOut()` — 기본값
 
-Loop Types:
-* `cycle` (default)
-* `pingpong`
-* `offset`
-* `continue`
+루프 종류:
+- `cycle` — 기본값
+- `pingpong`
+- `offset`
+- `continue`
 
-Keyframes:
-* `0` (default)
-* `X`
+참조할 키프레임 수:
+- `0` — 기본값
+- 원하는 개수 `X`
 
 ---
 
 ### [Append To Expression (v1.0)](Append_To_Expression.jsx)
 
-Append new code to all selected properties that contain expressions.
+표현식이 들어 있는 선택 속성의 코드 끝에 새 코드를 덧붙여요.
 
 ---
 
 ### [Apply Maintain Stroke Width Expression (v1.0)](Apply_Maintain_Stroke_Width_Expression.jsx)
 
-Search through all layers in the current composition, find all Stroke Width
-properties, and apply an expression to maintain the stroke width visually despite any scale.
+현재 컴포지션의 모든 레이어를 검색해 `Stroke Width` 속성을 찾고, 레이어 크기가 바뀌어도 화면에서 선 두께가 일정하게 보이도록 표현식을 적용해요.
 
 ---
 
 ### [Disable Selected Expressions (v1.0)](Disable_Selected_Expressions.jsx)
 
-Disable the expression for all selected properties.
+선택한 모든 속성의 표현식을 꺼요.
 
 ---
 
 ### [Enable Selected Expressions (v1.0)](Enable_Selected_Expressions.jsx)
 
-Enable the expression for all selected properties.
+선택한 모든 속성의 표현식을 켜요.
 
 ---
 
 ### [Find All Expressions (v1.0)](Find_All_Expressions.jsx)
 
-Find and report all active expressions in the current project. Useful in preparing
-compositions for Lottie.
+현재 프로젝트에서 활성화된 표현식을 전부 찾아서 알려줘요. Lottie용 컴포지션을 정리할 때 유용해요.
 
 ---
 
 ### [Fix Fresh Pickwhip Expression (v2.2)](Fix_Fresh_Pickwhip_Expression.jsx)
 
-Append `.value;` to the end of an expression recently set with the pickwhip.
+픽휩으로 방금 연결한 표현식 끝에 `.value;`를 붙여요.
 
 ---
 
 ### [Set Simple Time Remap Loop (v2.1)](Set_Simple_Time_Remap_Loop.jsx)
 
-Automatically enable Time Remapping, set the appropriate keyframes, and apply the
-`loopOut()` expression to correctly loop a layer.
+타임 리매핑을 자동으로 켜고 필요한 키프레임을 만든 다음, 레이어가 끊김 없이 반복되도록 `loopOut()` 표현식을 적용해요.
 
 ---
 
 ### [Toggle Maintain Scale Expression (v2.1)](Toggle_Maintain_Scale_Expression.jsx)
 
-Toggle an expression that maintains visual scale for layer regardless of Z position.
+레이어의 Z 위치가 바뀌어도 화면에서 보이는 크기를 유지하는 표현식을 켜거나 꺼요.
 
 ---
 
 ### [Update Expressions (v1.1)](Update_Expressions.jsx)
 
-Find an replace all instances of a specific expression with a new expression.
+프로젝트에서 지정한 표현식 코드를 찾아 새 표현식으로 한꺼번에 바꿔요.
 
 ---
 
 ### [Update Stroke Weight Expressions (v1.0)](Update_Stroke_Weight_Expressions.jsx)
 
-There are a few variations of a `Maintain Stroke Weight` expression floating around
-the internet but I believe mine is the best as it handles 0% scale much more elegantly. Use the
-script to replace a common alternate.
+인터넷에 여러 버전으로 돌아다니는 `Maintain Stroke Weight` 표현식 중 흔히 쓰이는 구식을 찾아, 0% 스케일도 더 안정적으로 처리하는 버전으로 바꿔요.
 
-OLD:
+기존 코드:
+
 `value / length(toComp([0,0]), toComp([0.7071,0.7071])) || 0.001;`
 
-NEW:
-`s = length(toComp([0,0]),toComp([0.7071,0.7071])); (s) ? value / s : 0;`
+변경할 코드:
 
+`s = length(toComp([0,0]),toComp([0.7071,0.7071])); (s) ? value / s : 0;`

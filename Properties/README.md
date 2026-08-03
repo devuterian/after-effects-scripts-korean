@@ -1,95 +1,86 @@
-# 🎛️ Properties Scripts
+# 🎛️ 속성 스크립트
 
 ### [Add Additional Animation Control (v1.1)](Add_Additional_Animation_Control.jsx)
 
-Add an additional animation controller to the layer for the selected property.
+선택한 속성을 조절할 수 있는 애니메이션 컨트롤러를 레이어에 하나 더 추가해요.
 
 ---
 
 ### [Add Properties To Essential Graphics (v2.1)](Add_Properties_To_Essential_Graphics.jsx)
 
-Add all selected properties to Essential Graphics Panel. If any properties belong to
-a native After Effects expression controller then use the effect name instead.
+선택한 모든 속성을 Essential Graphics 패널에 추가해요. After Effects 기본 표현식 컨트롤 효과에 속한 속성은 속성명 대신 효과 이름을 사용해요.
 
-* `Angle Control`
-* `Checkbox Control`
-* `Color Control`
-* `Dropdown Menu Control`
-* `Layer Control`
-* `Point Control`
-* `Slider Control`
+지원하는 컨트롤:
+- `Angle Control`
+- `Checkbox Control`
+- `Color Control`
+- `Dropdown Menu Control`
+- `Layer Control`
+- `Point Control`
+- `Slider Control`
 
 ---
 
 ### [Add Visibility Controller (v2.1)](Add_Visibility_Controller.jsx)
 
-Add a checkbox that controls the visibility, using opacity, for a selected layer.
+선택한 레이어의 불투명도를 조절해 표시 여부를 켜고 끄는 체크박스 컨트롤을 추가해요.
 
 ---
 
 ### [Build Dropdown Selector (v1.0)](Build_Dropdown_Selector.jsx)
 
-Create a new controller layer and add a `Dropdown Control`. You can now toggle the
-visibility of all layers in the current composition. This dropdown will also be added to the
-Essential Graphics Panel for the current composition.
+새 컨트롤러 레이어와 `Dropdown Control`을 만들어요. 이 드롭다운으로 현재 컴포지션의 레이어 표시 여부를 하나씩 전환할 수 있고, 현재 컴포지션의 Essential Graphics 패널에도 자동으로 추가돼요.
 
 ---
 
 ### [Estimate Path Length (v1.0)](Estimate_Path_Length.jsx)
 
-Add two sliders to the selected layer to estimate the length of a selected path.
-Increase the `Path Samples` slider for a more accurate length and use the `Path Length` slider
-to reveal the path length.
+선택한 패스 길이를 추정하는 슬라이더 두 개를 레이어에 추가해요. `Path Samples` 값을 올리면 계산이 더 정확해지고, `Path Length` 슬라이더에서 추정 길이를 확인할 수 있어요.
 
 ---
 
 ### [Export Path Points (v2.1)](Export_Path_Points.jsx)
 
-Export path points for the select path property to a text file on the desktop.
+선택한 패스 속성의 포인트 좌표를 바탕화면의 텍스트 파일로 내보내요.
 
 ---
 
 ### [Expose Essential Properties (v2.2)](Expose_Essential_Properties.jsx)
 
-Essential Properties from a nested composition can not be directly added to the
-Essential Graphic Panel of the parent composition.
+중첩 컴포지션의 Essential Properties는 상위 컴포지션의 Essential Graphics 패널에 바로 추가할 수 없어요.
 
-Instead, run this script to expose those Essential Properties by using an intermediate expression
-controller. Select a layer to add all properterties or select specific properties to add them.
+이 스크립트는 중간 표현식 컨트롤러를 만들어 해당 속성을 상위 컴포지션에 노출해요. 레이어를 선택하면 가능한 속성을 전부 추가하고, 속성을 직접 선택하면 선택한 것만 추가해요.
 
-This script does not currently support `Dropdown Menu Control`.
+현재 `Dropdown Menu Control`은 지원하지 않아요.
 
 ---
 
 ### [Flip Path (v1.0)](Flip_Path.jsx)
 
-Flip a `Shape` or `Mask` path either `Horizontally` or `Vertically`. Supports both
-static paths and keyframed paths.
+`Shape` 또는 `Mask` 패스를 가로·세로 방향으로 뒤집어요. 정적인 패스와 키프레임이 있는 패스를 모두 지원해요.
 
 ---
 
 ### [Increase All Pin Sizes (v1.1)](Increase_All_Pin_Sizes.jsx)
 
-Increase the scale of all DuIK Pin layers in the current project.
+현재 프로젝트에 있는 모든 DuIK Pin 레이어의 크기를 키워요.
 
 ---
 
 ### [Move Parametric Anchor Point (v1.3)](Move_Parametric_Anchor_Point.jsx)
 
-Select the `Position` property of a parametric Rectangle or Ellipse and apply an
-expression to move the Anchor Point. This allows shapes to have their sizes change but remain
-locked to one edge or corner.
+파라메트릭 사각형이나 타원의 `Position` 속성을 선택한 뒤, 앵커 포인트를 옮기는 표현식을 적용해요. 도형 크기가 바뀌어도 지정한 모서리나 변에 고정된 것처럼 유지할 수 있어요.
 
-Use the popup window grid to choose which side or corner to move the Anchor Point.
+팝업의 3×3 그리드에서 앵커 포인트를 붙일 위치를 고르세요.
 
 ---
 
 ### [Remove Disabled Strokes (v1.0)](Remove_Disabled_Strokes.jsx)
 
-Select any shape layers and run the script to remove all disabled Stroke properties.
+선택한 셰이프 레이어에서 비활성화된 모든 `Stroke` 속성을 제거해요.
 
-When converting a typing animation from `Text Animator` to `Shape layer` for Lottie my workflow
-typically uses:
+Lottie용 타이핑 애니메이션을 `Text Animator`에서 `Shape Layer`로 바꿀 때는 보통 아래 순서로 사용해요.
+
 1. `Layers/Create_Shapes_From_Text.jsx`
 2. `Properties/Remove_Disabled_Strokes.jsx`
 3. `Keyframes/Keyframe_Group_Opacities.jsx`
@@ -98,57 +89,49 @@ typically uses:
 
 ### [Rename Selected Properties (v1.0)](Rename_Selected_Properties.jsx)
 
-Rename the selected properties appending numbers as needed.
+선택한 속성 이름에 필요한 만큼 번호를 붙여서 순서대로 바꿔요.
 
 ---
 
 ### [Round Selected Property Values (v2.1)](Round_Selected_Property_Values.jsx)
 
-Round the values for all selected properties to the nearest whole number. Currently
-supports basic properties with 1, 2, or 3 dimensions.
+선택한 모든 속성 값을 가장 가까운 정수로 반올림해요. 현재는 1차원, 2차원, 3차원 기본 속성을 지원해요.
 
 ---
 
 ### [Separate Size Dimensions (v1.2)](Separate_Size_Dimensions.jsx)
 
-Separate the size dimensions for a parametric rectangle or ellipse by adding a
-slider for both `X Size` and `Y Size` to the layer.
+파라메트릭 사각형이나 타원의 크기를 X와 Y로 나눠 조절할 수 있도록 레이어에 `X Size`, `Y Size` 슬라이더를 추가해요.
 
 ---
 
 ### [Set New Color (v2.2)](Set_New_Color.jsx)
 
-Select a color property and set a new color based on the original color, blend mode,
-and opacity. Colors are calculated using the After Effects order of operations. Supports the
-following blend modes:
+색상 속성을 선택한 뒤 원래 색, 혼합 모드, 불투명도를 기준으로 새 색을 계산해 적용해요. After Effects의 연산 순서를 그대로 따르며 아래 혼합 모드를 지원해요.
 
-* `Multiply`
-* `Screen`
+- `Multiply`
+- `Screen`
 
 ---
 
 ### [Swap Property Values (v2.1)](Swap_Property_Values.jsx)
 
-Swap the values of two selected properties with the same property type.
+같은 속성 타입을 가진 두 속성의 값을 서로 바꿔요.
 
 ---
 
 ### [Swap Selected Property Dimensions (v2.2)](Swap_Selected_Property_Dimensions.jsx)
 
-Swap the dimension values for all selected properties. For example, swap the x and y
-size values for a rectangle shape layer.
+선택한 모든 속성의 차원 값을 서로 바꿔요. 예를 들어 사각형 셰이프의 X 크기와 Y 크기를 맞바꿀 수 있어요.
 
 ---
 
 ### [Toggle Puppet On Transparent (v1.0)](Toggle_Puppet_On_Transparent.jsx)
 
-Toggle the `On Transparent` checkbox for every instance of the `Puppet` effect in
-the current project. This eliminates situations where the `Expansion` didn't quite grab every
-pixel for the underlying layer and leaves an extra little snippet.
+현재 프로젝트의 모든 `Puppet` 효과에서 `On Transparent` 옵션을 켜거나 꺼요. `Expansion`이 레이어의 가장자리 픽셀을 전부 잡지 못해 찌꺼기가 남는 상황을 줄일 수 있어요.
 
 ---
 
 ### [Toggle Puppet Pin Types (v2.2)](Toggle_Puppet_Pin_Types.jsx)
 
-Toggle the types of selected puppet pins between `Position` and `Advanced`.
-
+선택한 퍼펫 핀 타입을 `Position`과 `Advanced` 사이에서 전환해요.
