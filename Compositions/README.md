@@ -24,6 +24,13 @@
 
 ---
 
+### [Add Numbered Markers (v1.0)](Add_Numbered_Markers.jsx)
+
+Remove existing markers and add new numbered markers at regular intervals
+throughout the active composition.
+
+---
+
 ### [Add Posterize Time Adjustment Layer (v2.1)](Add_Posterize_Time_Adjustment_Layer.jsx)
 
 현재 컴포지션에 `Posterize Time` 효과가 들어간 조정 레이어를 추가해요. 기본 `Frame Rate` 값은 현재 프레임레이트의 절반으로 설정돼요.
@@ -84,6 +91,12 @@
 
 ---
 
+### [Delete All Composition Markers (v1.0)](Delete_All_Composition_Markers.jsx)
+
+Delete all composition markers from every composition in the project.
+
+---
+
 ### [Enable Collapse Transformations (v1.1)](Enable_Collapse_Transformations.jsx)
 
 프로젝트 안의 모든 레이어에서 `Collapse Transformations` 스위치를 켜요. 마커 코멘트가 정확히 `Do Not Collapse Transformations`인 레이어는 건너뛰어요.
@@ -105,6 +118,12 @@
 ### [Increment Composition Versions (v2.3)](Increment_Composition_Versions.jsx)
 
 현재 프로젝트에 있는 모든 컴포지션 이름을 확인해서 버전 번호가 있으면 1씩 올려요.
+
+---
+
+### [Remove Guides (v1.0)](Remove_Guides.jsx)
+
+Remove all guides from the current composition.
 
 ---
 

@@ -12,6 +12,13 @@
 
 ---
 
+### [Export Image Layers (v1.0)](Export_Image_Layers.jsx)
+
+Export all image layers with scale over 100% to a text file on the desktop.
+Automatically deduplicates by image path and stacks multiple scale instances.
+
+---
+
 ### [Frame Navigator (v1.1)](Frame_Navigator.jsx)
 
 현재 시간 표시기를 빠르게 움직여 타임라인을 탐색해요.

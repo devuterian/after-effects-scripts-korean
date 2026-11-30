@@ -77,7 +77,7 @@ SRT 파일을 선택하면 모든 자막을 After Effects `Text Layer`로 바꿔
 
 ---
 
-### [Extend All Layers (v1.2)](Extend_All_Layers.jsx)
+### [Extend All Layer Durations (v1.3)](Extend_All_Layer_Durations.jsx)
 
 현재 프로젝트의 모든 컴포지션에서 모든 레이어 길이를 해당 컴포지션 전체 길이에 맞춰 늘려요.
 

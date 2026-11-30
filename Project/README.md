@@ -1,35 +1,14 @@
 # 🗄️ 프로젝트 스크립트
 
-### [Add Folder To Render Queue (v1.0)](Add_Folder_To_Render_Queue.jsx)
+### [Add Comments To Selected Items (v1.0)](Add_Comments_To_Selected_Items.jsx)
 
-프로젝트 패널에서 폴더 하나를 선택하고 실행하면, 그 안의 하위 폴더까지 검색해 모든 컴포지션을 렌더 큐에 추가해요.
-
----
-
-### [Add Labeled Items To Render Queue (v1.0)](Add_Labeled_Items_To_Render_Queue.jsx)
-
-지정한 라벨이 붙은 모든 컴포지션을 렌더 큐에 추가해요.
-
----
-
-### [Add Selected Compositions To Render Queue (v1.0)](Add_Selected_Compositions_To_Render_Queue.jsx)
-
-선택한 컴포지션을 렌더 큐에 추가해요. 기본 출력 모듈은 `H.264 MP4`를 사용하지만, 컴포지션 이름에 `_TEXT_`가 들어 있으면 `Apple ProRes 4444 + Alpha`를 사용해요.
-
-> [!CAUTION]
-> 특정 작업 환경에 맞춰 만든 스크립트예요. After Effects에 두 출력 모듈 템플릿이 모두 등록되어 있어야 해요.
+Add a comment to all selected compositions in the project file
 
 ---
 
 ### [Add Selection To New Folder (v1.0)](Add_Selection_To_New_Folder.jsx)
 
 프로젝트 패널에서 선택한 모든 항목을 새 폴더에 넣어요.
-
----
-
-### [Clean Render Queue (v2.1)](Clean_Render_Queue.jsx)
-
-렌더 큐의 항목을 정리해요.
 
 ---
 
@@ -50,17 +29,6 @@ Overlord 소스 폴더에서 현재 프로젝트에 임포트되지 않은 파�
 ### [Export Text To File (v1.0)](Export_Text_To_File.jsx)
 
 선택한 모든 텍스트 레이어의 내용을 바탕화면의 `export.txt` 파일 하나로 내보내요.
-
----
-
-### [Manually Render PNG Sequence (v1.1)](Manually_Render_PNG_Sequence.jsx)
-
-렌더 큐에서 계속 문제가 생기는데 원인을 확인할 시간이 없을 때 임시로 만든 수동 PNG 시퀀스 렌더 스크립트예요.
-
-먼저 `Work Area`를 지정한 뒤 실행하고, PNG 시퀀스를 저장할 폴더를 선택하면 돼요.
-
-> [!CAUTION]
-> 평소 렌더링에는 권장하지 않아요. `saveFrameToPng()`는 공식 문서에 없는 함수라서 이후 버전에서 사라지거나 동작이 바뀔 수 있어요. 출력 품질도 렌더 큐를 사용하는 것보다 떨어져요.
 
 ---
 
@@ -108,6 +76,13 @@ Overlord 소스 폴더에서 현재 프로젝트에 임포트되지 않은 파�
 
 ---
 
+### [Reset Selected Item Labels (v1.0)](Reset_Selected_Item_Labels.jsx)
+
+Restore all selected item labels to their default as defined in the After Effects
+preferences.
+
+---
+
 ### [Set All Item Labels To None (v2.1)](Set_All_Item_Labels_To_None.jsx)
 
 현재 프로젝트의 모든 항목 라벨을 `None`, 즉 라벨 `0`으로 설정해요.
@@ -117,6 +92,12 @@ Overlord 소스 폴더에서 현재 프로젝트에 임포트되지 않은 파�
 ### [Set Proxies From Folder (v2.3)](Set_Proxies_From_Folder.jsx)
 
 지정한 폴더의 파일을 사용해 프로젝트 안의 모든 컴포지션에 프록시를 설정해요.
+
+---
+
+### [Set Selected Duration (v1.0)](Set_Selected_Duration.jsx)
+
+Set the duration of all selected compositions in the Project Panel.
 
 ---
 

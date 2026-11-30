@@ -28,6 +28,7 @@ After Effects에서 직접 실행하려면 `파일(File) > 스크립트(Scripts)
 - 🏷️ [마커](/Markers)
 - 🗄️ [프로젝트](/Project)
 - 🎛️ [속성](/Properties)
+- 🚀 [Render](/Render)
 - 🎯 [선택](/Selection)
 - 🧰 [유틸리티](/Utilities)
 
