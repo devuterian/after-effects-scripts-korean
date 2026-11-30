@@ -14,8 +14,7 @@
 
 ### [Export Image Layers (v1.0)](Export_Image_Layers.jsx)
 
-Export all image layers with scale over 100% to a text file on the desktop.
-Automatically deduplicates by image path and stacks multiple scale instances.
+크기가 100%를 넘는 이미지 레이어를 모두 바탕화면의 텍스트 파일로 내보내요. 같은 이미지 경로는 하나로 합치고, 같은 이미지에 적용된 여러 배율은 함께 적어요.
 
 ---
 

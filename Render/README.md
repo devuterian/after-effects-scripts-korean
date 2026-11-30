@@ -1,17 +1,13 @@
-# 🚀 Render Scripts
+# 🚀 렌더 스크립트
 
 ### [Add Commented Items To Render Queue (v1.0)](Add_Commented_Items_To_Render_Queue.jsx)
 
-Add all eligible compositions to the Render Queue. A composition is considered
-eligible when it has a comment that matches the `render%%template` format.
+렌더 큐에 추가할 수 있는 컴포지션을 모두 추가해요. 코멘트가 `render%%template` 형식인 컴포지션이 대상이에요.
 
 > [!CAUTION]
-> Specified render templates should exist within the project. For example this script is
-> generally expecting either Apple ProRes 422 HQ or Apple ProRes 4444 + Alpha. There is no error
-> checking so missing templates will not fail gracefully.
+> 지정한 렌더 템플릿이 프로젝트 안에 있어야 해요. 이 스크립트는 기본적으로 Apple ProRes 422 HQ나 Apple ProRes 4444 + Alpha를 쓴다고 가정해요. 오류 검사가 없어서 템플릿이 없으면 안내 없이 오류로 중단돼요.
 
-Once a composition has been added and a template has been applied the final file will be
-converted from hyphan-delimited `-` to underscore-delimited `_` naming per client request.
+컴포지션을 추가하고 템플릿을 적용하면, 클라이언트 요청에 맞춰 최종 파일 이름의 하이픈(`-`)을 밑줄(`_`)로 바꿔요.
 
 ---
 
@@ -38,13 +34,10 @@ converted from hyphan-delimited `-` to underscore-delimited `_` naming per clien
 
 ### [Add Time Spans To Render Queue (v1.0)](Add_Time_Spans_To_Render_Queue.jsx)
 
-Add composition time spans to the render queue based on markers in the active
-composition. Creates separate render items for each time span between markers, with output
-files named using marker comments.
+활성 컴포지션의 마커를 기준으로 구간별 렌더 큐 항목을 추가해요. 마커와 마커 사이 구간마다 렌더 항목을 따로 만들고, 출력 파일 이름에는 마커 코멘트를 붙여요.
 
 > [!CAUTION]
-> These script was built for a very specific use-case and requires a sepcific Output Template
-> to exist in your After Effects project. Feel free to adjust.
+> 아주 특정한 작업 환경에 맞춰 만든 스크립트라서, After Effects 프로젝트에 특정 출력 모듈 템플릿이 있어야 해요. 필요하면 직접 고쳐서 쓰세요.
 
 ---
 

@@ -41,6 +41,7 @@ const categoryNamesKo = {
     "Markers": "마커",
     "Project": "프로젝트",
     "Properties": "속성",
+    "Render": "렌더",
     "Selection": "선택",
     "Utilities": "유틸리티"
 };

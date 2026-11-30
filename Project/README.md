@@ -2,7 +2,7 @@
 
 ### [Add Comments To Selected Items (v1.0)](Add_Comments_To_Selected_Items.jsx)
 
-Add a comment to all selected compositions in the project file
+프로젝트 패널에서 선택한 모든 컴포지션에 코멘트를 추가해요.
 
 ---
 
@@ -78,8 +78,7 @@ Overlord 소스 폴더에서 현재 프로젝트에 임포트되지 않은 파�
 
 ### [Reset Selected Item Labels (v1.0)](Reset_Selected_Item_Labels.jsx)
 
-Restore all selected item labels to their default as defined in the After Effects
-preferences.
+선택한 모든 항목의 라벨을 After Effects 환경설정에 지정된 기본값으로 되돌려요.
 
 ---
 
@@ -97,7 +96,7 @@ preferences.
 
 ### [Set Selected Duration (v1.0)](Set_Selected_Duration.jsx)
 
-Set the duration of all selected compositions in the Project Panel.
+프로젝트 패널에서 선택한 모든 컴포지션의 길이를 설정해요. 길이는 초 단위로 입력해요.
 
 ---
 
