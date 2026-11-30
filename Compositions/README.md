@@ -26,8 +26,7 @@
 
 ### [Add Numbered Markers (v1.0)](Add_Numbered_Markers.jsx)
 
-Remove existing markers and add new numbered markers at regular intervals
-throughout the active composition.
+기존 마커를 지우고 현재 컴포지션 전체에 일정한 간격으로 번호 마커를 새로 추가해요. 간격은 팝업에서 초 단위로 입력해요.
 
 ---
 
@@ -93,7 +92,7 @@ throughout the active composition.
 
 ### [Delete All Composition Markers (v1.0)](Delete_All_Composition_Markers.jsx)
 
-Delete all composition markers from every composition in the project.
+프로젝트 안의 모든 컴포지션에서 컴포지션 마커를 전부 지워요.
 
 ---
 
@@ -123,7 +122,7 @@ Delete all composition markers from every composition in the project.
 
 ### [Remove Guides (v1.0)](Remove_Guides.jsx)
 
-Remove all guides from the current composition.
+현재 컴포지션의 가이드를 모두 지워요.
 
 ---
 
